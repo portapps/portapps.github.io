@@ -30,6 +30,30 @@ Some modifications have been made through policies to ensure portability:
 * `disable_crash_reporter` : If enabled, the crash reporter is disabled (default `true`).
 * `cleanup` : Cleanup leftover folders (default `false`)
 
+### Default browser
+
+External links reuse your portable session or start Firefox Developer Edition if
+it is closed.
+
+Keep `app.multiple_instances: false` in `phyrox-developer-portable.yml`. Remove
+`-no-remote`, `-new-instance`, and `MOZ_NO_REMOTE` overrides.
+
+Run this command from the portable directory in PowerShell:
+
+```powershell
+.\phyrox-developer-portable.exe register-browser
+```
+
+In Windows Settings > Apps > Default apps, select **Phyrox Developer Edition
+Portable** for **HTTP** and **HTTPS**.
+
+Registration is per user and needs no admin rights. Run the command again if you
+move the portable directory.
+
+Use one portable copy/profile at a time. Start Firefox Developer Edition before
+opening several links simultaneously to avoid initialization and cleanup
+conflicts.
+
 ### Policies
 
 You can use [custom policies](https://support.mozilla.org/en-US/kb/customizing-firefox-using-policiesjson) by creating `data/policies.json` file like this one:

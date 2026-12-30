@@ -23,3 +23,24 @@ Here is what differs from the original release to ensure portability :
 </code></pre></div></div>
 
 * `cleanup` : Cleanup leftover folders (default `false`)
+
+### Default browser
+
+External links reuse your portable session or start Brave if it is closed.
+Launching the wrapper again without arguments displays an existing-instance
+error instead of opening another window.
+
+Run this command from the portable directory in PowerShell:
+
+```powershell
+.\brave-portable.exe register-browser
+```
+
+In Windows Settings > Apps > Default apps, select **Brave Portable** for
+**HTTP** and **HTTPS**.
+
+Registration is per user and needs no admin rights. Run the command again if
+you move the portable directory.
+
+Use one portable copy at a time. Start Brave before opening several links
+simultaneously to avoid initialization and cleanup conflicts.
