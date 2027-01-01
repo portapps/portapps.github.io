@@ -28,6 +28,7 @@
     }
   ],
   "groups": [
+    "26.2",
     "26.1",
     "24.1",
     "23.1",
@@ -41,6 +42,15 @@
     "18.1"
   ],
   "releases": [
+    {
+      "version": "26.2.032",
+      "release": "46",
+      "date": "2027/01/01",
+      "type": "release",
+      "original": "smartgit-@version@.7z",
+      "platforms": ["win64"],
+      "formats": ["setup", "7z"]
+    },
     {
       "version": "26.1.056",
       "release": "45",
