@@ -24,6 +24,7 @@
     }
   ],
   "groups": [
+    "8.39",
     "7.60",
     "7.49",
     "7.36",
@@ -37,6 +38,15 @@
     "1.39"
   ],
   "releases": [
+    {
+      "version": "8.39.3",
+      "release": "12",
+      "date": "2027/01/01",
+      "type": "release",
+      "original": "signal-desktop-win-@version@.exe",
+      "platforms": ["win64"],
+      "formats": ["setup", "7z"]
+    },
     {
       "version": "7.60.0",
       "release": "11",
