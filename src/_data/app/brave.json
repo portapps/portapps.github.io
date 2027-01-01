@@ -24,6 +24,7 @@
     }
   ],
   "groups": [
+    "1.101",
     "1.98",
     "1.95",
     "1.92",
@@ -96,6 +97,15 @@
     "0.15"
   ],
   "releases": [
+    {
+      "version": "1.101.68",
+      "release": "103",
+      "date": "2027/01/01",
+      "type": "release",
+      "original": "brave_installer-@platform@.exe",
+      "platforms": ["win64"],
+      "formats": ["setup", "7z"]
+    },
     {
       "version": "1.98.60",
       "release": "102",
