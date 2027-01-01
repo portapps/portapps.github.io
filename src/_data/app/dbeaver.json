@@ -28,6 +28,7 @@
     }
   ],
   "groups": [
+    "26.3",
     "26.2",
     "25.3",
     "25.0",
@@ -50,6 +51,15 @@
     "5.2"
   ],
   "releases": [
+    {
+      "version": "26.3.1",
+      "release": "53",
+      "date": "2027/01/01",
+      "type": "release",
+      "original": "dbeaver-ce-@version@.zip",
+      "platforms": ["win64"],
+      "formats": ["setup", "7z"]
+    },
     {
       "version": "26.2.0",
       "release": "52",
