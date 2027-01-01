@@ -24,6 +24,7 @@
     }
   ],
   "groups": [
+    "160",
     "156",
     "150",
     "140",
@@ -49,6 +50,15 @@
     "79"
   ],
   "releases": [
+    {
+      "version": "160.0.8195.91",
+      "release": "24",
+      "date": "2027/01/01",
+      "type": "release",
+      "original": "ungoogled-chromium-@platform@.7z",
+      "platforms": ["win64"],
+      "formats": ["setup", "7z"]
+    },
     {
       "version": "156.0.8078.48",
       "release": "23",
